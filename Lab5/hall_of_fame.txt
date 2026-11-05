@@ -1,0 +1,3 @@
+Hero: Sir Patrick | Score: 43 | Status: failed
+Hero: Sir Patrick | Score: 73 | Status: survived
+Hero: Sir Christoper Lee | Score: 51 | Status: survived
