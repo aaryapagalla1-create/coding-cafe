@@ -7,7 +7,12 @@ Lab work for Coding Café, FM102.
 
 ## Contents
 
-- `lab1/` — terminal
-- `lab2/` — variables, types, operations, I/O
-- `lab3/` — conditionals and loops
-- `lab4/` — git and github
+- `Lab1/` — terminal
+- `Lab2/` — variables, types, operations, I/O
+- `Lab3/` — conditionals and loops
+- `Lab4/` — git and github
+- `Lab5/` — functions, modules and data handling
+- `Lab6/` — data structures and csv files
+- `Lab7/` — objects, encapsulation, and abstraction
+- `Lab8/` — classes, inheritance and polymorphism
+- `Lab9/` — numpy, pandas & matplotlib
